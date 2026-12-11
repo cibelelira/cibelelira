@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="420" viewBox="0 0 480 420" role="img" aria-label="Cibele Lira — Desenvolvimento de Software · Dados · IA">
+<defs>
+<radialGradient id="glow" cx="78%" cy="30%" r="55%"><stop offset="0" stop-color="#4b2f6b" stop-opacity=".55"/><stop offset="1" stop-color="#110b17" stop-opacity="0"/></radialGradient>
+<radialGradient id="moon" cx="40%" cy="40%" r="60%"><stop offset="0" stop-color="#fbf5fa"/><stop offset="1" stop-color="#e6d6ea"/></radialGradient>
+<linearGradient id="gshade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#b9a3e3" stop-opacity=".35"/></linearGradient>
+<linearGradient id="fogG" x1="0" x2="1"><stop offset="0" stop-color="#b9a3e3" stop-opacity="0"/><stop offset=".5" stop-color="#b9a3e3" stop-opacity=".10"/><stop offset="1" stop-color="#b9a3e3" stop-opacity="0"/></linearGradient>
+</defs><style>
+.float{animation:fl 5s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.blink{animation:bl 6s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.tw{animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.9}50%{opacity:.2}}
+.fly{animation:fly 26s linear infinite}
+@keyframes fly{from{transform:translate(0,0)}to{transform:translate(-700px,-50px)}}
+.flap{animation:flap .45s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes flap{to{transform:scaleY(.5)}}
+.fog{animation:fog 30s linear infinite}
+@keyframes fog{from{transform:translateX(-120px)}to{transform:translateX(120px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="480" height="420" rx="20" fill="#110b17"/><rect width="480" height="420" rx="20" fill="url(#glow)"/>
+<circle class="tw" style="animation-delay:0s" cx="60" cy="50" r="1.6" fill="#f0e8f0"/><circle class="tw" style="animation-delay:1s" cx="400" cy="190" r="1.4" fill="#f0e8f0"/><circle class="tw" style="animation-delay:2s" cx="110" cy="150" r="1.2" fill="#f0e8f0"/>
+<mask id="cr"><rect width="480" height="420" fill="#fff"/><circle cx="378" cy="68" r="37" fill="#000"/></mask><circle cx="360" cy="80" r="40" fill="url(#moon)" mask="url(#cr)"/>
+<g transform="translate(240 150) scale(0.8)"><g class="float">
+<ellipse cx="0" cy="110" rx="30" ry="5" fill="#b9a3e3" opacity=".15"/>
+<path d="M-44 16 C-44 -36 44 -36 44 16 L44 82 Q36 92 28 82 Q20 92 12 82 Q4 92 -4 82 Q-12 92 -20 82 Q-28 92 -36 82 L-44 84Z" fill="#f0e8f0"/><path d="M-44 16 C-44 -36 44 -36 44 16 L44 82 Q36 92 28 82 Q20 92 12 82 Q4 92 -4 82 Q-12 92 -20 82 Q-28 92 -36 82 L-44 84Z" fill="url(#gshade)"/>
+<g class="blink"><ellipse cx="-14" cy="14" rx="5" ry="7" fill="#07040a"/><ellipse cx="14" cy="14" rx="5" ry="7" fill="#07040a"/></g>
+<circle cx="-12" cy="11" r="1.6" fill="#fff"/><circle cx="16" cy="11" r="1.6" fill="#fff"/>
+<ellipse cx="-25" cy="28" rx="6" ry="3.5" fill="#d390ad" opacity=".35"/><ellipse cx="25" cy="28" rx="6" ry="3.5" fill="#d390ad" opacity=".35"/>
+<path d="M-5 28 Q0 32 5 28" stroke="#07040a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+</g></g>
+<path d="M0 420 V372 Q120 352 240 366 Q360 380 480 356 V420Z" fill="#07040a"/>
+<text x="240" y="306" font-family="Georgia,'Times New Roman',serif" font-size="38" fill="#f0e8f0" text-anchor="middle">Cibele Lira</text>
+<text x="240" y="336" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#d390ad" text-anchor="middle" letter-spacing="1">Desenvolvimento de Software · Dados · IA</text>
+<rect x=".5" y=".5" width="479" height="419" rx="20" fill="none" stroke="#3a2b4a"/>
+</svg>
