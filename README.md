@@ -28,10 +28,6 @@ Também curso **Administração (Business &amp; Commerce)**, com previsão de co
 
 <p align="center"><img src="assets/profile/certificacoes-pt.svg" width="960" alt="Certificações: Introdução à Python · USP · 2024, Engenharia de Software · FIAP · 2025, Java Development · FIAP · 2025, Git e GitHub (noções básicas) · IBM · 2025; Projetos e programas: Embaixadora Estudantil Google · 2026, PIBITI · PUC Minas · app de saúde da mulher" /></p>
 
-### Atividade
-
-<p align="center"><img src="assets/contrib/vulto.svg" width="960" alt="Gráfico de contribuições do último ano com o fantasminha Vulto comendo os quadradinhos. Atualizado todo dia." /></p>
-
 ### Contato
 
 <p><a href="https://www.linkedin.com/in/cibelelira"><img src="assets/profile/links/linkedin-pt.svg" width="103" height="40" alt="LinkedIn" /></a> <a href="https://github.com/cibelelira?tab=repositories"><img src="assets/profile/links/github-pt.svg" width="86" height="40" alt="GitHub" /></a></p>
