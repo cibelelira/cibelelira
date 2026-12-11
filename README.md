@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-pt-mobile.svg" /><img src="assets/profile/hero-pt.svg" width="960" alt="Cibele Lira — Desenvolvimento de Software, Dados e IA. Construo sistemas, organizo dados e uso IA para automatizar processos." /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-pt-mobile.svg" /><img src="assets/profile/hero-pt-v2.svg" width="960" alt="Cibele Lira — Desenvolvimento de Software, Dados e IA. Construo sistemas, organizo dados e uso IA para automatizar processos." /></picture></p>
 
 <img align="right" src="assets/profile/perfil-pt.svg" width="420" alt="SELECT * FROM cibele — foco: desenvolvimento, dados e IA; formação: ADS, PUC Minas; cursando: Administração (Business &amp; Commerce); base: Recife, PE; experiência: desenvolvedora full stack." />
 
